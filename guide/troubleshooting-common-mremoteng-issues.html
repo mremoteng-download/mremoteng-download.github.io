@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <link
+    href="https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap"
+    rel="stylesheet">
+
+  <title>Solving Common Problems and Issues in mRemoteNG</title>
+  <meta name="description" content="Find solutions to common mRemoteNG issues, such as connection errors, display problems, and authentication issues.">
+  <link rel="shortcut icon" href="../assets/images/favicon.ico" type="image/x-icon">
+
+  <link rel="stylesheet" type="text/css" href="../assets/css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="../assets/css/font-awesome.css">
+  <link rel="stylesheet" href="../assets/css/templatemo-training-studio.css">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Troubleshooting Common mRemoteNG Issues - mRemoteNG">
+  <meta property="og:description" content="A guide to help you resolve frequent problems encountered with mRemoteNG, ensuring a stable and productive remote session experience.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mremoteng-download.github.io/guide/troubleshooting-common-mremoteng-issues.html">
+  <meta property="og:image" content="https://mremoteng-download.github.io/assets/images/guide/3.avif">
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "headline": "Troubleshooting Common mRemoteNG Issues",
+      "description": "This article provides practical solutions for common issues faced by users of mRemoteNG, from connectivity problems to configuration challenges.",
+      "image": "https://mremoteng-download.github.io/assets/images/guide/3.avif",
+      "datePublished": "2025-11-27",
+      "author": {
+        "@type": "Organization",
+        "name": "mRemoteNG"
+      },
+      "publisher": {
+          "@type": "Organization",
+          "name": "mRemoteNG",
+          "url": "https://mremoteng-download.github.io/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://mremoteng-download.github.io/assets/images/favicon.ico"
+          }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://mremoteng-download.github.io/guide/troubleshooting-common-mremoteng-issues.html"
+      }
+    }
+    </script>
+</head>
+
+<body>
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <!-- ***** Logo Start ***** -->
+            <a href="../index.html" class="logo">
+                <span>m</span>RemoteNG
+            </a>
+            <!-- ***** Logo End ***** -->
+            <!-- ***** Menu Start ***** -->
+            <ul class="nav">
+              <li class="scroll-to-section"><a href="../index.html">Home</a></li>
+              <li><a href="../history.html">History</a></li>
+              <li><a href="../aboutus.html">About Us</a></li>
+              <li><a href="/guide/" class="active">Guide</a></li>
+            </ul>
+            <a class='menu-trigger'>
+              <span>Menu</span>
+            </a>
+            <!-- ***** Menu End ***** -->
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <section class="section" id="article-content" style="padding-top: 140px; padding-bottom: 80px;">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-10 offset-lg-1">
+          <div class="section-heading">
+            <h2>Troubleshooting Common <em>mRemoteNG</em> Issues</h2>
+            <img src="../assets/images/line-dec.png" alt="divider">
+          </div>
+          <div class="about-content">
+            <div class="text-block">
+              <h3>Resolving Connection Problems</h3>
+              <p>
+                Even with a powerful tool like <strong>mRemoteNG</strong>, you may occasionally encounter issues. This guide is designed to help you troubleshoot and resolve some of the most common problems, getting you back to work quickly. Most issues can be resolved with a few simple checks, so it's always best to start with the basics.
+              </p>
+            </div>
+
+            <div class="text-block">
+              <h3>Issue: Unable to Connect</h3>
+              <p>
+                One of the most frequent issues is a failure to connect to a remote host. Here are a few things to check:
+              </p>
+              <ul>
+                  <li><strong>Check Network Connectivity:</strong> Ensure your computer has a stable network connection and can reach the remote host. Use tools like `ping` or `tracert` from your command line to test connectivity.</li>
+                  <li><strong>Verify Hostname and Credentials:</strong> Double-check that the hostname/IP address, port, username, and password are all entered correctly in the connection settings. A small typo can prevent a connection.</li>
+                  <li><strong>Firewall and Antivirus:</strong> Your computer's firewall or antivirus software might be blocking the connection. Temporarily disable them to see if this resolves the issue. If it does, you will need to add an exception for <strong>mRemoteNG</strong> in your security software's settings.</li>
+                  <li><strong>Check Remote Host:</strong> The issue might be on the remote server itself. Ensure the service you are trying to connect to (e.g., RDP, SSH) is running and configured to accept connections.</li>
+              </ul>
+            </div>
+
+            <div class="text-block">
+                <h3>Issue: RDP Connections Fail or Display Incorrectly</h3>
+                <p>
+                    RDP connections can sometimes be tricky. Here are some common solutions:
+                </p>
+                <ul>
+                    <li><strong>Check RDP Version:</strong> In the connection settings, try changing the "RDP Version" to a different value. Sometimes "rdpLib" works when the default doesn't, or vice-versa.</li>
+                    <li><strong>Authentication Level:</strong> The "Authentication Level" setting can also cause issues. Try setting it to "No authentication" or "TLS" to see if it resolves the problem, but be aware of the security implications.</li>
+                    <li><strong>Display and Color Settings:</strong> In the connection properties, try adjusting the "Colors" setting (e.g., from 32 bit to 16 bit) or changing the resolution.</li>
+                </ul>
+                <p>
+                    For more tips on optimizing your connection, the main <a href="../index.html">mRemoteNG</a> page offers a wealth of information.
+                </p>
+            </div>
+
+            <div class="text-block">
+              <h3>Issue: SSH Key Authentication Fails</h3>
+              <p>
+                If you're using SSH with private key authentication, consider the following:
+              </p>
+              <ul>
+                  <li><strong>Key Format:</strong> mRemoteNG's native SSH client requires keys to be in the PuTTY ".ppk" format. If your key is in OpenSSH format, you will need to convert it using the PuTTYgen utility.</li>
+                  <li><strong>Key Path:</strong> Ensure the path to your private key file is correct in the connection settings.</li>
+                  <li><strong>Permissions:</strong> On the remote server, check that the permissions on your `~/.ssh/authorized_keys` file are correct (usually 600).</li>
+              </ul>
+            </div>
+            <img src="../assets/images/guide/3.avif" alt="Troubleshooting mRemoteNG" class="img-fluid rounded mt-4 mb-4">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="footer-content">
+            <div class="social-icons">
+              <a href="https://x.com/github" target="_blank"><i class="fa fa-twitter"></i></a>
+              <a href="https://www.instagram.com/google/" target="_blank"><i class="fa fa-instagram"></i></a>
+            </div>
+            <div class="footer-info">
+              <p>Email: <a href="mailto:support@mremoteng-download.github.io">support@mremoteng-download.github.io</a></p>
+              <p><a href="../privacypolicy.html">Privacy Policy</a></p>
+            </div>
+            <div class="copyright">
+              <p>Copyright &copy; 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/jquery-2.1.0.min.js"></script>
+  <script src="../assets/js/popper.js"></script>
+  <script src="../assets/js/bootstrap.min.js"></script>
+  <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

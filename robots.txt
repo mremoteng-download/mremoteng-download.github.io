@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mremoteng-download.github.io/sitemap.xml
